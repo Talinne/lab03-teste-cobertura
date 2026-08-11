@@ -1,5 +1,7 @@
-name: Test Pipe
-on: push
+name: Test Pipeline
+
+on: [push]
+
 jobs:
   build:
     runs-on: ubuntu-latest
